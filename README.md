@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="502" height="850" alt="截图" src="https://github.com/user-attachments/assets/72aa9809-ddbe-4cfe-ad2d-a480b2740752" />
+  <img width="502" height="850" alt="截图" src="https://github.com/user-attachments/assets/784012bb-aa65-44f4-8aa1-b7cb30254719" />
 </p>
 
 
@@ -18,4 +18,4 @@
 ------------------
 本仓库开源的是项目初版核心思路代码，欢迎以此为参考定制你自己的版本。
 
-插件后续的版本可通过[爱发电](https://afdian.com/a/Gohyrt)赞助获取。
+插件后续的完整版本可通过我的[爱发电](https://afdian.com/a/Gohyrt)赞助获取。
